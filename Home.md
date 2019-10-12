@@ -1,6 +1,6 @@
 ### SECRETS - an application that will store your deepest secrets
 
-## Main functionalities:
+Main functionalities:
 1. Save secret note
 2. Get secret note
 3. Get all secret notes
