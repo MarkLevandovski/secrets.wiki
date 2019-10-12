@@ -1,4 +1,4 @@
-**### Secrets - an application that will store your deepest secrets**
+### Secrets - an application that will store your deepest secrets**
 
 ## Main functionalities:
 1. Save secret note
