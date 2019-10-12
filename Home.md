@@ -10,12 +10,11 @@ Architecture:
 1. DB
 * NoSQL
 
-DB design:
+- DB design:
 One table with columns: ID, MESSAGE, TIMESTAMP
 
 2. API
-* RestTemplate/WebFlux
-* endpoints:
+* RestTemplate/WebFlux with following endpoints:
 - postSecretNote
 - getSecretNote
 - getAllSecretNotes
@@ -24,6 +23,6 @@ One table with columns: ID, MESSAGE, TIMESTAMP
 3. UI
 * Dashboard page with:
 - displayed all secret notes
-- add secret note button that saves new note
+- add secret note button that saves a new note
 
 
